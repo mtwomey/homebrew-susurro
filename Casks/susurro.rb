@@ -1,6 +1,6 @@
 cask "susurro" do
-  version "0.3.0"
-  sha256 "3d9a2766ddae837c3c641d1378621d6b0a70b355129f706edfb62f32591ebb29"
+  version "0.3.1"
+  sha256 "c63cddee0149f46e78cf54d71490d565f9dc40bed37e121c97b38eee002ea880"
 
   url "https://github.com/mtwomey/susurro/releases/download/v#{version}/Susurro-#{version}.zip"
   name "Susurro"
